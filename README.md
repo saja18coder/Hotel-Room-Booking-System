@@ -1,2 +1,2 @@
-# Hotel-Room-Booking-System
+# hotel-booking-system
 This is my simple project
